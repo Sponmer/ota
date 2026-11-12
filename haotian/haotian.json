@@ -1,0 +1,15 @@
+{
+  "updates": [
+    {
+      "datetime": "1794461693",
+      "filename": "aospa-calcite-unofficial-haotian-20261112.zip",
+      "url": "https://sourceforge.net/projects/rom-sponmer/files/AOSPA/haotian/261112/aospa-calcite-unofficial-haotian-20261112.zip/download",
+      "recovery_sha256": "cb3243618c6b19d47a2fd0f97393fac99ea7955f9103c31ef85dceae6dc5b4e5",
+      "size": "5288820473",
+      "build_type": "unofficial",
+      "version": "Calcite",
+      "version_code": "1794461693",
+      "android_spl": "2026-08-05"
+    }
+  ]
+}
