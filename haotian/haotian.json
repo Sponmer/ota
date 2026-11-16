@@ -1,14 +1,14 @@
 {
   "updates": [
     {
-      "datetime": "1794461693",
-      "filename": "aospa-calcite-unofficial-haotian-20261112.zip",
-      "url": "https://sourceforge.net/projects/rom-sponmer/files/AOSPA/haotian/261112/aospa-calcite-unofficial-haotian-20261112.zip/download",
-      "recovery_sha256": "cb3243618c6b19d47a2fd0f97393fac99ea7955f9103c31ef85dceae6dc5b4e5",
-      "size": "5288820473",
+      "datetime": "1794811221",
+      "filename": "aospa-calcite-unofficial-haotian-20261116.zip",
+      "url": "https://sourceforge.net/projects/rom-sponmer/files/AOSPA/haotian/261116/aospa-calcite-unofficial-haotian-20261116.zip/download",
+      "recovery_sha256": "3694c357f60fcf9407cbc348cc4259e872e93c0c2d70f27970a5b81f2927e60a",
+      "size": "5307004236",
       "build_type": "unofficial",
       "version": "Calcite",
-      "version_code": "1794461693",
+      "version_code": "1794811221",
       "android_spl": "2026-08-05"
     }
   ]
